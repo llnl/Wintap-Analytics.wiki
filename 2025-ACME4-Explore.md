@@ -5,6 +5,6 @@ document findings and generate pretty pictures
 
 [Benoit's notes](wiki/2025-acme4-explore/benoit-hamelin)
 
-**New contributors**
-
-Add your own page, and jot down notes of what you aim to accomplish, as well as what you manage to do.
+**New contributors: add your own page, and jot down notes of what you aim to accomplish, as well as what you manage to do.
+We will garden the wiki along impersonal categories as it grows.
+For the time being, just make a neat little room of your own.
