@@ -5,6 +5,8 @@ document findings and generate pretty pictures
 
 [[Benoit Hamelin]]
 
+[[Kristine Monteith]]
+
 **New contributors:** add your own page, and jot down notes of what you aim to accomplish, as well as what you manage to do.
 We will garden the wiki along impersonal categories as it grows.
 For the time being, just make a neat little room of your own.
