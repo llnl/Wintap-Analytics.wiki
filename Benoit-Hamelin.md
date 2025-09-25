@@ -21,6 +21,7 @@
     - How good is the fidelity of DLL loading records?
 - [ ] Processes are the files they manipulate
 - [ ] Processes are the registry keys they manipulate
+- [ ] Processes are the elements of their command line (conditioned on process name)
 
 ## Further stretch goals and things I would like to explore
 
