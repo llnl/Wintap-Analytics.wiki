@@ -9,8 +9,13 @@
 - [X] Label agent processes
     - Most folks don't care about the Wintap agent and its subprocesses, nor about the Amazon agent.
     - Notebook [process-platform-specific.ipynb](../blob/main/2025-acme4-explore/process-platform-specific.ipynb) identifies processes associated to the Wintap agent and the AWS system telemetry capture system.
-- [ ] Coarse task-based labeling
+- [ ] ~Coarse task-based labeling~
     - Split processes between user-type activity, admin-type activity, machine-driven activity, and stuff I don't know about yet.
+
+## Software categorization
+
+- Subcategorize process names by command lines
+    - Command lines convey a notion of intention behind running a process.
 
 ## Data mapping based on events
 
