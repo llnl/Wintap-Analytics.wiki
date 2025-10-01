@@ -14,7 +14,7 @@
 
 ## Software categorization
 
-- Subcategorize process names by command lines
+- [ ] Subcategorize process names by command lines
     - Command lines convey a notion of intention behind running a process.
 
 ## Data mapping based on events
