@@ -14,19 +14,35 @@
 
 ## Software categorization
 
-- [ ] Subcategorize process names by command lines
+- [x] Subcategorize process names by command lines
     - Command lines convey a notion of intention behind running a process.
 
-## Data mapping based on events
+## Process instance embedding
 
-- [ ] Processes are their near ancestors
-- [ ] Processes are the places on the network they reached out to
-- [ ] Processes are the network services they provide
-- [ ] Processes are the DLLs they load
-    - How good is the fidelity of DLL loading records?
-- [ ] Processes are the files they manipulate
-- [ ] Processes are the registry keys they manipulate
-- [ ] Processes are the elements of their command line (conditioned on process name)
+A process instance is characterized by the events that happened in association to it.
+These events themselves involve artifacts that get described in distinct vocabularies.
+How do I bring all of this together?
+
+**First off**: engineer categorical features out of each event type.
+For a given event, I will count on enumerating a set of categorical features and their respective _weight_.
+
+1. Consider the problem conditioned by command line category.
+1. Processes tagged under this category become the _training set_.
+1. Gather events associated to the process: processes are bags of the categorical features expressed under these events.
+    - This gives me count vectors for each process.
+1. Unsupervised information weight transform.
+1. Cluster either with EVoC or with the UMAP-HDBSCAN tandem.
+    - Since the number of processes for each category is likely small, the latter is likely the best option.
+    - These clusters constitute _coherent and explainable_ categories of process instances.
+1. Train a supervised information weight transform of the count vectors with labels derived from _these clusters_!
+    - Modulates feature weights so as to deal with the mixing of vocabularies. Even if some vocabularies are rarer, their mattering is determined by the subclasses.
+
+The results are a joint embedding of processes from the perspective of everything they do!
+
+Issues:
+
+- Only involves events. This is not a general metric mixing approach. Including non-event vocabularies such as launch origin, command line aspects or process ancestry don't seem fitting.
+- While the embedding can be used to induce a similarity notion between software packages or hosts (as bags of processes), it won't mix easily with other representations of these complex objects (e.g. hosts as the bags of their autoruns).
 
 ## Further stretch goals and things I would like to explore
 
